@@ -1,0 +1,22 @@
+{
+  "train": {
+    "name": "train",
+    "characters": 398969326,
+    "utf8_bytes": 1087797168,
+    "total_tokens": 232322214,
+    "unique_tokens": 51979,
+    "tokens_per_character": 0.5823059540171266
+  },
+  "test": {
+    "name": "test",
+    "characters": 43971942,
+    "utf8_bytes": 119900992,
+    "total_tokens": 25644169,
+    "unique_tokens": 51873,
+    "tokens_per_character": 0.5831939148832681
+  },
+  "combined": {
+    "total_tokens": 257966383,
+    "unique_tokens": 51980
+  }
+}

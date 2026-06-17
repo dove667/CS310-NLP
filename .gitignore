@@ -1,0 +1,89 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+.venv
+venv/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights & checkpoints
+model_checkpoints/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.ggml
+*.ckpt
+*.h5
+
+# Large datasets
+*.jsonl
+*.jsonl.gz
+*.json.gz
+*.parquet
+*.arrow
+*.feather
+*.hdf5
+*.h5
+*.db
+*.sqlite
+*.csv
+
+# Dataset directories
+Labs/lab11/MMLU/
+Labs/lab8/dataset/
+Labs/lab9/hh-rlhf/
+
+# Data json files (instruction data, model outputs, eval results)
+**/instruction-data*.json
+**/responses*.json
+**/alpaca_eval.json
+**/annotations.json
+**/gpt2-355M-sft_model_outputs.json
+**/mask_dpo_outputs*.json
+**/mask_outputs.json
+Labs/lab12/math_full_minus_math500.json
+
+# Large text corpora
+*.txt
+
+# Embeddings & vector files
+*.vec
+*.bin
+
+# Logs & job output
+*.out
+*.log
+
+# Certificates & secrets
+*.pem
+*.key
+*.crt
+
+# PDF files — KEEP (do not ignore)
+# !*.pdf
+
+# Misc
+.idea/
+*.swp
+*.swo
